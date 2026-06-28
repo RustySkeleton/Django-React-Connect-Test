@@ -1,0 +1,13 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/RustySkeleton/Django-React-Connect-Test.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[remote "frontend"]
+	url = https://github.com/RustySkeleton/Django-React-Connect-Test.git/frontend
+	fetch = +refs/heads/*:refs/remotes/frontend/*
